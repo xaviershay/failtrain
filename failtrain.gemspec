@@ -3,10 +3,10 @@ Gem::Specification.new do |s|
   s.version  = '1.0.0'
   s.summary  = 'All aboard the fail train'
   s.platform = Gem::Platform::RUBY
+  s.required_ruby_version = '>= 3.2'
   s.authors  = ["Xavier Shay"]
   s.email    = ["hello@xaviershay.com"]
   s.homepage = "http://github.com/xaviershay/failtrain"
-  s.has_rdoc = false
 
   s.files    = Dir.glob("lib/**/*.rb") +
                Dir.glob("bin/*") +
